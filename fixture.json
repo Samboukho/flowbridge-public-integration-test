@@ -1,7 +1,29 @@
 {
+  "schemaVersion": 1,
   "campaign": "FB-CONVERGENCE-005",
   "kind": "synthetic-validation-fixture",
-  "requestId": "FB005-GH-001",
-  "summary": "Validate guarded branch, pull request, independent review, and reconciliation flow",
-  "sensitive": false
+  "runId": "FB005-GH-001",
+  "target": {
+    "repository": "Samboukho/flowbridge-public-integration-test",
+    "branch": "validation/fb005-001"
+  },
+  "operations": [
+    "branch",
+    "commit",
+    "pull_request",
+    "independent_review",
+    "merge_reconciliation"
+  ],
+  "safeguards": {
+    "proprietarySourceIncluded": false,
+    "credentialsIncluded": false,
+    "customerDataIncluded": false,
+    "githubActionsEnabled": false,
+    "rulesetBypassUsed": false,
+    "authorSelfApproval": false
+  },
+  "expectedReview": {
+    "independentApprovalRequired": true,
+    "mergeRequiresApproval": true
+  }
 }

@@ -1,0 +1,7 @@
+{
+  "campaign": "FB-CONVERGENCE-005",
+  "kind": "synthetic-validation-fixture",
+  "requestId": "FB005-GH-001",
+  "summary": "Validate guarded branch, pull request, independent review, and reconciliation flow",
+  "sensitive": false
+}
